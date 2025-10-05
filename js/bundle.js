@@ -2009,7 +2009,7 @@ const GallerySection = () => {
             lineNumber: 53,
             columnNumber: 13
           }, undefined), /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_5__.jsxDEV)("div", {
-            className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+            className: "grid grid-cols-1 md:grid-cols-2 gap-6 justify-items-center",
             children: currentImages.map((image, index) => /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_5__.jsxDEV)(_ui_card__WEBPACK_IMPORTED_MODULE_1__.Card, {
               className: "border-0 bg-white shadow-lg hover:shadow-2xl transition-all duration-500 group cursor-pointer overflow-hidden",
               onClick: () => openLightbox(image),
@@ -2843,7 +2843,7 @@ const SourcesSection = () => {
           lineNumber: 17,
           columnNumber: 11
         }, undefined), /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxDEV)("div", {
-          className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+          className: "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 justify-items-center",
           children: _data_mock__WEBPACK_IMPORTED_MODULE_3__.africaData.sources.map((source, index) => {
             const IconComponent = lucide_react__WEBPACK_IMPORTED_MODULE_5__[source.icon];
             return /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_4__.jsxDEV)(_ui_card__WEBPACK_IMPORTED_MODULE_0__.Card, {
